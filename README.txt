@@ -10,4 +10,3 @@ version 1.0.0.01
 0 - domain update,sever update
 0 - git deployment 
 1 - commit and merge 
-
