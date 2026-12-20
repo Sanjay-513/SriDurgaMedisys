@@ -1,16 +1,20 @@
 /* Product data. Edit here when the catalogue changes. */
 const C=[
 {id:'litho',n:'Lithotripsy Equipment',d:'Pneumatic intracorporeal lithotripters for kidney, ureter and bladder stones.',i:[
-['Litho Digital Plus (DMS-LT-22)','Direct-contact pneumatic lithotripsy under endoscopic vision, with digital pressure indication.','',
-    ['ABS plastic control unit, compact and light','Digitally controlled pulse mechanism for single and continuous modes','Continuous mode runs from 1 to 12 pulses per second','Control unit, handpiece and probe balanced for safety to the endoscope and against stone migration','Digital pressure display for finer measurement than the Litho Digital'],
-    [['Line voltage','85–265 VAC, 50–60 Hz, 100 mA'],['Power / temperature','20 W, 0–60 °C'],['Input gas','Oxygen or compressed dry air'],['Inlet pressure','0.7 – 5.0 kg/cm²'],['Outlet pressure','0–5 kg/cm², digital display'],['Modes','Single pulse, continuous pulse'],['Dimensions (w×h×d)','220 × 126 × 196 mm'],['Weight','1120 g'],['Ureteroscopy probes','0.8, 1, 1.2, 1.5 mm / 610 mm'],['PCNL miniperc probes','0.8, 1, 1.2, 1.5 mm / 450 mm'],['PCNL probes','2, 2.5 mm / 450 mm'],['Lithobridge probes','1, 1.2, 1.5 mm / 460 mm']],
+['Litho Digital Plus (DMS-LT-22)','Direct-contact pneumatic lithotripsy under endoscopic vision, with digital pressure indication.','',0,0,
+    
     [['Litho Module','Foot switch to control the unit hands-free during the procedure.'],
-    ['Foot Switch','Foot switch to control the unit hands-free during the procedure.'],
+    ['Foot Switch','Foot switch to control the unit hands-free during the procedure'],
     ['Oxygen Regulator','Regulates the gas supply to the unit from an oxygen cylinder.'],
     ['Handpiece','Handpiece that holds the probe and connects to the control unit.'],
     ['Probe','Litho probes for ureteroscopy (0.8, 1, 1.2, 1.5 mm / 610 mm), PCNL miniperc (0.8, 1, 1.2, 1.5 mm / 450 mm), PCNL (2, 2.5 mm / 450 mm) and Lithobridge (1, 1.2, 1.5 mm / 460 mm).'],
     ['Air Compressor','Air compressor that supplies compressed dry air to the unit.'],
-    ['Suction Set','Suction set for the lithotripsy setup.']]],
+    ['Suction Set','Suction set for the lithotripsy setup.'],
+    ['Complete Set ','Suction set for the lithotripsy setup.','',
+        ['ABS plastic control unit, compact and light','Digitally controlled pulse mechanism for single and continuous modes','Continuous mode runs from 1 to 12 pulses per second','Control unit, handpiece and probe balanced for safety to the endoscope and against stone migration','Digital pressure display for finer measurement than the Litho Digital'],
+    [['Line voltage','85–265 VAC, 50–60 Hz, 100 mA'],['Power / temperature','20 W, 0–60 °C'],['Input gas','Oxygen or compressed dry air'],['Inlet pressure','0.7 – 5.0 kg/cm²'],['Outlet pressure','0–5 kg/cm², digital display'],['Modes','Single pulse, continuous pulse'],['Dimensions (w×h×d)','220 × 126 × 196 mm'],['Weight','1120 g'],['Ureteroscopy probes','0.8, 1, 1.2, 1.5 mm / 610 mm'],['PCNL miniperc probes','0.8, 1, 1.2, 1.5 mm / 450 mm'],['PCNL probes','2, 2.5 mm / 450 mm'],['Lithobridge probes','1, 1.2, 1.5 mm / 460 mm']]
+    ],
+]],
 ['Litho Digital (DMS-LT-21)','Reliable, economical pneumatic lithotripter for stone fragmentation in kidney, ureter and bladder.','',['Rust-proof, well-balanced ABS body','Single pulse and multiple pulse modes, 1 to 12 pulses per second','Pressure set by knob and monitored on a pressure dial','Design removes thermal obstacles to keep performance steady'],[['Line voltage','85–265 VAC, 50–60 Hz, 100 mA'],['Power / temperature','20 W, 0–60 °C'],['Input gas','Oxygen or compressed dry air'],['Inlet pressure (min)','0.8 kg/cm²'],['Modes','Single pulse, multiple pulse'],['Dimensions (w×h×d)','220 × 126 × 196 mm'],['Weight','1120 g'],['Probes','Ureteroscopy 0.8–1.5 mm / 610 mm; PCNL 0.8–2.5 mm / 450 mm; Lithobridge 1–1.5 mm / 460 mm']],[['Foot Switch','Foot switch to control the unit hands-free during the procedure.'],['Oxygen Regulator','Regulates the gas supply to the unit from an oxygen cylinder.'],['Handpiece','Handpiece that holds the probe and connects to the control unit.'],['Probe','Litho probes for ureteroscopy (0.8, 1, 1.2, 1.5 mm / 610 mm), PCNL miniperc (0.8, 1, 1.2, 1.5 mm / 450 mm), PCNL (2, 2.5 mm / 450 mm) and Lithobridge (1, 1.2, 1.5 mm / 460 mm).'],['Air Compressor','Air compressor that supplies compressed dry air to the unit.'],['Suction Set','Suction set for the lithotripsy setup.']]]]},
 
 {id:'uro',n:'Uroflowmetry',d:'Auto-calibrated uroflowmetry system with printout and voiding chair.',i:[
@@ -94,20 +98,166 @@ const C=[
 
 ]},
 {id:'lap',n:'Laparoscopy Products',d:'Trocars, graspers, scissors, needle holders, applicators and accessories.',i:[
-['Trocars','Sharp trocars with cannula and valve; 10 mm safety trocar also available.','3, 5, 7, 10, 12, 15 mm',0,0],
+
 ['Reducers','10 mm to 5 mm, flap-on and sleeve types.','',0,0],
-['Clip Applicator 3 in 1','Clip applicator for laparoscopic surgery.','',0,0],
-['Needle Holders','Straight handle: straight, right curved, left curved, parrot, tooth and self-aligning jaws.','',0,0],
-['Autoclavable Scissors','Curved, hook and straight scissors.','',0,0],
-['Autoclavable Graspers','Maryland, Babcock, tooth, long bowel, small bowel, mixer and Allis.','',0,0],
-['Graspers and Forceps','Fenestrated, alligator, Crocie Olmi, Endoclinch, tinaculum, Maxigrip, standard, 10 mm spoon and 10 mm claw.','',0,0],
-['Suction Irrigation Sets','Thumb control and trumpet types.','',0,0],
-['Bipolar Maryland Grasper','Bipolar dissecting grasper.','',0,0],
-['Veress Needle','Pneumoperitoneum needle.','120 mm',0,0],
-['Knot Pushers and Knot Tier','Knot pusher with cutter, knot tier with reducer, 5 mm rod type.','',0,0],
-['Needles and Applicators','Port closure needle, ring applicator (double puncture), PCOD needle, aspiration needle.','',0,0],
-['Monopolar Hook, Spatula and Mayoma Screw','Autoclavable hook and spatula; Mayoma screw.','',0,0],
-['Sukhdiya Type Uterine Manipulator','Uterine manipulator.','',0,0],
-['Bipolar and Monopolar Cables','Laparoscopy electrosurgical cables.','',0,0]]}];
+
+['Multi Function Trocars','Content venum namba ','3.5 mm , 5.5 mm , 10.5 mm ',0,0],
+['Flap Trocars','Content venum namba ','5.5 mm , 7 mm , 10.5 mm , 15 mm',0,0],
+['Safety Trocars','Content venum namba ','5 mm , 7 mm , 10 mm ',0,0],
+['Hasson Trocars','Content venum namba ',' 5.5 mm , 10 mm ',0,0],
+['Disposable Trocars','Content venum namba ','  5 mm  ',0,0],
+['Veress Needle','Content venum namba ','160 , 140 , 120 , 100 ',0,0],
+
+['Clip Applicator ','Clip applicator for laparoscopic surgery.','',0,0,
+    [['Clip Applicator 3 in 1','Content Venum namba'],
+    ['Hemo Lock Clip Applicator','Content Venum namba'],
+    ['Clip Applicator 90 deg','Content Venum namba'],
+    ['Clip Applicator S/A - Adjustable Jaws','Content Venum namba'],
+    ['Hemo Lock Clip Applicaator 5 mm','Content Venum namba'],
+    ['Clip Applicator 5 mm ','Content Venum namba']]],
+
+
+
+['Needle Holders','Content Venum namba','',0,0,
+    [
+        ['Ethicon Needle Holder','Content Venum namba'],
+        ['Storz Needle Holder','Content Venum namba'],
+        ['Self Riding Jaw','Content Venum namba'],
+        ['Curved Jaw','Content Venum namba'],
+        ['Stright Jaw','Content Venum namba'],
+        ['Parrot Jaw','Content Venum namba'],
+        ['1/2 Tooth Jaw','Content Venum namba']
+    ]
+],
+['Nande Needle','Content Venum namba','',0,0,
+    [
+        ['Nande Needle Right','Content Venum namba'],
+        ['Nande Needle Left','Content Venum namba'],
+        ['Nande Needle Curved','Content Venum namba']
+    ]
+],
+['TOT Needle R & L','Content Venum namba'],
+['Port Closure Needle','Content Venum namba'],
+['Handle Plain','Content Venum namba'],
+['Handle with Rachet','Content Venum namba'],
+
+['Scissor','Content Venum namba','',0,0,
+    [
+        ['D/A Curved Scissor','Content Venum namba'],
+        ['D/A Stright Scissor','Content Venum namba'],
+        ['D/A Short Scissor','Content Venum namba'],
+        ['Micro Scissor','Content Venum namba'],
+        ['S/A Scissor','Content Venum namba'],
+        ['Hook Scissor','Content Venum namba']
+    ]
+],
+['Graspers','Content Venum namba','',0,0,
+    [
+        ['Maryland Flat','Content Venum namba','Long'],
+        ['Maryland','Content Venum namba','Long , Medium , Short'],
+        ['Babcock','Content Venum namba','Long , Short'],
+        ['Bowl ','Content Venum namba','Long , Medium, Short'],
+        ['Serrated','Content Venum namba'],
+        ['Universal','Content Venum namba'],
+        ['Serrated Short','Content Venum namba'],
+        ['Claw','Content Venum namba','2 x 3 , 2 x 4'],
+        ['Allis & Allis Toothed','Content Venum namba'],
+        ['Mixer','Content Venum namba',' 90 degree , 45 degree '],
+        ['Biopsy','Content Venum namba'],
+        ['Tinaculum','Content Venum namba'],
+        ['Debeky','Content Venum namba'],
+        ['Endo Clinch','Content Venum namba','Long , Short'],
+        ['Rat Tooth','Content Venum namba','1 x 2 '],
+        ['3 mm Inserts ','Content Venum namba','',
+            ['Mixer 90 deg' , 'Oval Bowl ',' Curved Scissor , Bowl , Alligator ',' 1 x 2 Tooth ']],
+    ]
+],
+['Bi - Polars','Content Venum namba','',0,0,
+    [
+        ['Bi - Polar Double Action','Content Venum namba','D/A Maryland , D/A Ruby , D/A Bowl'],
+        ['Bi - Polar Single Action Detachable ','Content Venum namba','D/A Maryland ,S/A Maryland , S/A Ruby , S/A Bowl'],
+        ['Bi - Polar X - Handle ','Content Venum namba',' Spiral , Flat '],
+        ['Bi - Polar U - Handle ','Content Venum namba',' Spiral , Flat '],
+    ]
+],
+['Bi - Clamp & Sealers', 'Content Venum Namba','',0,0,
+    [
+        ['Bi - Clamp Metal New ','Content Venum Namba'],
+        ['Bi - Clamp Metal ','Content Venum Namba'],
+        ['Bi - Clamp Coated ','Content Venum Namba'],
+        ['Vessel Sealer 5 mm ','Content Venum Namba',' 5mm '],
+        ['Vessel Sealer with Cutter 10 mm ','Content Venum Namba',' 10 mm '],
+    ]
+],
+['Uterine Manipulator & Vaginal Tube', 'Content Venum Namba','',0,0,
+    [
+        ['Uterine Manipulator Mangeshikar', 'Content Venum Namba'],
+        ['Uterine Manipulator Storz', 'Content Venum Namba'],
+        ['Uterine Manipulator with Die Injector', 'Content Venum Namba'],
+        ['Sukadhya Mangeshikar', 'Content Venum Namba'],
+        ['Uterine Manipulator Cup Set of 3', 'Content Venum Namba'],
+        ['Marwa Manipulator ', 'Content Venum Namba'],
+        ['Uterine Manipulator V Type', 'Content Venum Namba'],
+        ['Vaginal Tube', 'Content Venum Namba'],
+    ]
+],
+['Suction & Reducers','Content Venum Namba','',0,0,
+    [
+        ['Suction Trumpet 10 / 5', 'Content Venum Namba'],
+        ['Suction Thumb Control 10 / 5', 'Content Venum Namba'],
+        ['Suction Trumpet 5 mm', 'Content Venum Namba'],
+        ['Suction Thumb Control 5mm', 'Content Venum Namba'],
+        ['Scope Protection Tube ', 'Content Venum Namba',' 10 mm , 5 mm '],
+        ['Reducers','Content Venum namba ',' 20 / 10 , 15 / 10 , 10 / 7 , 7 / 5 , 5 / 3 ']
+    ]
+],
+['Working Element & Sheath','Content Venum Namba','',0,0,
+    [
+        ['Working Element Active','Content Venum Namba'],
+        ['Working Element Passive', 'Content Venum Namba'],
+        ['Working Element Double Stem', 'Content Venum Namba'],
+        ['Turp Inner & Outer Sheath', 'Content Venum Namba'],
+        ['Operative Sheath', 'Content Venum Namba'],
+        ['Diagonistic Sheath Double Channel','Content Venum Namba'],
+        ['Diagonistic Sheath Double Channel','Content Venum Namba']
+    ]
+],
+['Claw Forceps','Content Venum Namba','',0,0,
+    [
+        ['Claw Forcep 10 mm','Content Venum Namba','10 mm'],
+        ['Spoon 10 mm','Content Venum Namba','10 mm'],
+    ]
+],
+['Mini Lap & Die Injector','Content Venum Namba','',0,0,
+    [
+        ['Mini Lap ','Content Venum Namba' ,'Traumatic, Non Traumatic'],
+        ['Die Injector 1','Content Venum Namba'],
+        ['Die Injector 2','Content Venum Namba'],
+    ]
+],
+['Fan Retractors & Gold Finger','Content Venum Namba','',0,0,
+    [
+        ['Liver Retractor 5 mm','Content Venum Namba','5 mm'],
+        ['Liver Retractor 10 mm','Content Venum Namba','10 mm'],
+        ['Fan Retractor Elevated','Content Venum Namba','10 mm 5 Blades , 5 mm 5 Blades, 5 mm 3 Blades, 10 mm 2 Blades'],
+    ]
+],
+['Electrodes, Knives, Myoma Screw & Ring Band Applicator','Content Venum Namba','',0,0,
+    [
+        ['Bi - Polar Hook','Content Venum Namba'],
+        ['Hook ','Content Venum Namba'],
+        ['Spatula','Content Venum Namba'],
+        ['Aspiration Needle','Content Venum Namba'],
+        ['Knot Pusher 5mm','Content Venum Namba'],
+        ['Knot Pusher with Reducer 3 mm','Content Venum Namba'],
+        ['Endo Knife','Content Venum Namba','10 mm , 5 mm'],
+        ['Myoma Screw ','Content Venum Namba','10 mm , with pin 5 mm , plain 5 mm'],
+        ['PCOD Needle','Content Venum Namba'],
+        ['Ring Band Applicator','Content Venum Namba'],
+    ]
+]
+
+
+]}];
 const P=[];C.forEach(c=>c.i.forEach(x=>P.push({id:P.length,c:c.id,cn:c.n,n:x[0],d:x[1],s:x[2],f:x[3],t:x[4],k:x[5]})));
 const cn=id=>C.find(c=>c.id==id);
