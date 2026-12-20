@@ -15,7 +15,22 @@ const C=[
     [['Line voltage','85–265 VAC, 50–60 Hz, 100 mA'],['Power / temperature','20 W, 0–60 °C'],['Input gas','Oxygen or compressed dry air'],['Inlet pressure','0.7 – 5.0 kg/cm²'],['Outlet pressure','0–5 kg/cm², digital display'],['Modes','Single pulse, continuous pulse'],['Dimensions (w×h×d)','220 × 126 × 196 mm'],['Weight','1120 g'],['Ureteroscopy probes','0.8, 1, 1.2, 1.5 mm / 610 mm'],['PCNL miniperc probes','0.8, 1, 1.2, 1.5 mm / 450 mm'],['PCNL probes','2, 2.5 mm / 450 mm'],['Lithobridge probes','1, 1.2, 1.5 mm / 460 mm']]
     ],
 ]],
-['Litho Digital (DMS-LT-21)','Reliable, economical pneumatic lithotripter for stone fragmentation in kidney, ureter and bladder.','',['Rust-proof, well-balanced ABS body','Single pulse and multiple pulse modes, 1 to 12 pulses per second','Pressure set by knob and monitored on a pressure dial','Design removes thermal obstacles to keep performance steady'],[['Line voltage','85–265 VAC, 50–60 Hz, 100 mA'],['Power / temperature','20 W, 0–60 °C'],['Input gas','Oxygen or compressed dry air'],['Inlet pressure (min)','0.8 kg/cm²'],['Modes','Single pulse, multiple pulse'],['Dimensions (w×h×d)','220 × 126 × 196 mm'],['Weight','1120 g'],['Probes','Ureteroscopy 0.8–1.5 mm / 610 mm; PCNL 0.8–2.5 mm / 450 mm; Lithobridge 1–1.5 mm / 460 mm']],[['Foot Switch','Foot switch to control the unit hands-free during the procedure.'],['Oxygen Regulator','Regulates the gas supply to the unit from an oxygen cylinder.'],['Handpiece','Handpiece that holds the probe and connects to the control unit.'],['Probe','Litho probes for ureteroscopy (0.8, 1, 1.2, 1.5 mm / 610 mm), PCNL miniperc (0.8, 1, 1.2, 1.5 mm / 450 mm), PCNL (2, 2.5 mm / 450 mm) and Lithobridge (1, 1.2, 1.5 mm / 460 mm).'],['Air Compressor','Air compressor that supplies compressed dry air to the unit.'],['Suction Set','Suction set for the lithotripsy setup.']]]]},
+
+['Litho Digital ','Direct-contact pneumatic lithotripsy under endoscopic vision, with digital pressure indication.','',0,0,
+    
+    [['Litho Module','Foot switch to control the unit hands-free during the procedure.'],
+    ['Foot Switch','Foot switch to control the unit hands-free during the procedure'],
+    ['Oxygen Regulator','Regulates the gas supply to the unit from an oxygen cylinder.'],
+    ['Handpiece','Handpiece that holds the probe and connects to the control unit.'],
+    ['Probe','Litho probes for ureteroscopy (0.8, 1, 1.2, 1.5 mm / 610 mm), PCNL miniperc (0.8, 1, 1.2, 1.5 mm / 450 mm), PCNL (2, 2.5 mm / 450 mm) and Lithobridge (1, 1.2, 1.5 mm / 460 mm).'],
+    ['Air Compressor','Air compressor that supplies compressed dry air to the unit.'],
+    ['Suction Set','Suction set for the lithotripsy setup.'],
+    ['Complete Set ','Suction set for the lithotripsy setup.','',
+        ['ABS plastic control unit, compact and light','Digitally controlled pulse mechanism for single and continuous modes','Continuous mode runs from 1 to 12 pulses per second','Control unit, handpiece and probe balanced for safety to the endoscope and against stone migration','Digital pressure display for finer measurement than the Litho Digital'],
+    [['Line voltage','85–265 VAC, 50–60 Hz, 100 mA'],['Power / temperature','20 W, 0–60 °C'],['Input gas','Oxygen or compressed dry air'],['Inlet pressure','0.7 – 5.0 kg/cm²'],['Outlet pressure','0–5 kg/cm², digital display'],['Modes','Single pulse, continuous pulse'],['Dimensions (w×h×d)','220 × 126 × 196 mm'],['Weight','1120 g'],['Ureteroscopy probes','0.8, 1, 1.2, 1.5 mm / 610 mm'],['PCNL miniperc probes','0.8, 1, 1.2, 1.5 mm / 450 mm'],['PCNL probes','2, 2.5 mm / 450 mm'],['Lithobridge probes','1, 1.2, 1.5 mm / 460 mm']]
+    ],
+]]
+]},
 
 {id:'uro',n:'Uroflowmetry',d:'Auto-calibrated uroflowmetry system with printout and voiding chair.',i:[
 ['Uroflowmetry System (DMS-UR-24)','Compact LCD uroflow module with sensor beaker and dot matrix printout.','',['32-bit microcontroller with SMD technology and 24-bit ADC measurement','Corrosion-free sensor; repeat tests without emptying the beaker','Printouts at 5 ml/div and 10 ml/div','Beaker full alert on LCD and LED','Last graph saved through power failure','Auto-calibrated; funnel and beaker are reusable and easy to clean'],[['Line voltage','85–265 VAC, 50–60 Hz, 50 mA'],['Power / temperature','Below 10 W, 0–55 °C'],['Micturition time','60 s normal, 300 s extended'],['Capacity','1000 ml / 2000 ml'],['Sensor','Strain gauge'],['Dimensions (w×h×d)','151 × 116 × 196 mm'],['Accuracy','±5% voided volume in reading, ±2% full range'],['Printer','Epson LX-310 dot matrix']]],
