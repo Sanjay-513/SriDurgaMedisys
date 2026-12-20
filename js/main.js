@@ -6,7 +6,7 @@ const ph=(l,c='')=>`<div class="ph ${c}"><div>${IC}${l}</div></div>`;
 let F='',Q='';
 const go=c=>{F=c};
 const mod=p=>(p.n.match(/\((.*)\)/)||['',''])[1];
-const items=p=>[{n:'LT Module ('+mod(p)+')',d:p.d,f:p.f,t:p.t}].concat(p.k.map(k=>({n:k[0],d:k[1]})));
+const items=p=>p.k.map(k=>({n:k[0],d:k[1],s:k[2],f:k[3],t:k[4]}));
 const crumb=a=>`<p class="crumb">${a.map(x=>x[1]?`<a href="${x[1]}">${x[0]}</a>`:x[0]).join(' / ')}</p>`;
 const tile=(n,d,h,l)=>`<a class="cd" href="${h}">${ph(l||'Product image')}<div class="t"><h3>${n}</h3><p>${d}</p><span class="m">View details</span></div></a>`;
 const card=p=>tile(p.n,p.d,L.p(p.id));
@@ -16,7 +16,7 @@ const detail=(p,i)=>{const c=cn(p.c),b=[['Products',L.all],[c.n,L.cat(c.id)]];
 if(!p.k)return pdv(b.concat([[p.n]]),p.n,p.d,p.s,p,p.n);
 const it=items(p);
 if(i==null||!it[+i])return `<section style="padding-top:40px"><div class="w">${crumb(b.concat([[p.n]]))}<div class="sh"><h2>${p.n}</h2></div><div class="g">${it.map((x,j)=>tile(x.n,x.d,L.i(p.id,j))).join('')}</div></div></section>`;
-const x=it[+i];return pdv(b.concat([[p.n,L.p(p.id)],[x.n]]),x.n,x.d,'',x,+i?x.n+' ('+p.n+')':x.n)};
+const x=it[+i];return pdv(b.concat([[p.n,L.p(p.id)],[x.n]]),x.n,x.d,x.s,x,+i?x.n+' ('+p.n+')':x.n)};
 function grid(){const q=Q.toLowerCase(),l=P.filter(p=>(!F||p.c==F)&&(p.n+p.d).toLowerCase().includes(q));document.getElementById('grid').innerHTML=l.length?l.map(card).join(''):'<p style="color:var(--mut)">No products match. Try another word or call us.</p>';document.getElementById('chips').innerHTML=[['','All']].concat(C.map(c=>[c.id,c.n])).map(a=>`<button class="chip ${F==a[0]?'on':''}" onclick="go('${a[0]}');grid()">${a[1]}</button>`).join('')}
 const V={
 home:()=>`<section class="hero"><div class="w hg"><div><h1>Precision urology and laparoscopy instruments.</h1><p class="lead">From pneumatic lithotripters to endoscopic accessories, Sri Durga Medisys supplies cost-effective, dependable equipment to surgeons and hospitals.</p><div class="row"><a class="btn pk" href="${L.all}">Browse catalogue</a><a class="btn ol" href="${wa('Hello Sri Durga Medisys, I would like to enquire about your products.')}" target="_blank" rel="noopener">WhatsApp enquiry</a></div></div><div style="position:relative">${ph('Hero image · 1200 × 960')}<div class="tag"><small>Our promise</small>Where care comes first</div></div></div></section>
