@@ -3,19 +3,20 @@ const L={all:'products.html',about:'about.html',cat:c=>'products.html?c='+c,p:id
 const WA='918248447282',wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 const IC='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg>';
 const ph=(l,c='')=>`<div class="ph ${c}"><div>${IC}${l}</div></div>`;
+const pic=(k,l)=>IMG[k.trim()]?`<div class="ph"><img src="${IMG[k.trim()]}" alt=""></div>`:ph(l);
 let F='',Q='';
 const go=c=>{F=c};
 const mod=p=>(p.n.match(/\((.*)\)/)||['',''])[1];
-const items=p=>p.k.map(k=>({n:k[0],d:k[1],s:k[2],f:k[3],t:k[4]}));
+const items=p=>p.k.map(k=>({n:k[0],d:k[1],s:k[2],f:k[3],t:k[4],key:p.n.trim()+' > '+k[0].trim()}));
 const crumb=a=>`<p class="crumb">${a.map(x=>x[1]?`<a href="${x[1]}">${x[0]}</a>`:x[0]).join(' / ')}</p>`;
-const tile=(n,d,h,l)=>`<a class="cd" href="${h}">${ph(l||'Product image')}<div class="t"><h3>${n}</h3><p>${d}</p><span class="m">View details</span></div></a>`;
+const tile=(n,d,h,l,key=n)=>`<a class="cd" href="${h}">${pic(key,l||'Product image')}<div class="t"><h3>${n}</h3><p>${d}</p><span class="m">View details</span></div></a>`;
 const card=p=>tile(p.n,p.d,L.p(p.id));
 const info=x=>`${x.f?`<h3>Features</h3><ul>${x.f.map(f=>`<li>${f}</li>`).join('')}</ul>`:''}${x.t?`<h3>Technical specifications</h3><table>${x.t.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>`:''}`;
-const pdv=(cr,n,d,s,x,w)=>`<section style="padding-top:40px"><div class="w">${crumb(cr)}<div class="pd">${ph('Product image · 1000 × 1000')}<div><h2>${n}</h2><p style="color:var(--mut)">${d}</p>${s?`<h3>Available sizes</h3><div class="sz">${s.split(', ').map(z=>`<span>${z}</span>`).join('')}</div>`:''}${info(x)}<div class="row" style="margin-top:32px"><a class="btn pk" href="tel:+918000593616">Call now</a><a class="btn wa" href="${wa(`Hello *_SRI DURGA MEDISYS_* \n\nI came across your website and found *${w}* that I'm interested in. Could you please share some more details about the product, its price, and availability? \n\nWaiting for your response. Thank you!\n\nProduct: *_${w}_*`)}" target="_blank" rel="noopener">WhatsApp enquiry</a></div></div></div></div></section>`;
+const pdv=(cr,n,d,s,x,w)=>`<section style="padding-top:40px"><div class="w">${crumb(cr)}<div class="pd">${pic(x.key||n,'Product image · 1000 × 1000')}<div><h2>${n}</h2><p style="color:var(--mut)">${d}</p>${s?`<h3>Available sizes</h3><div class="sz">${s.split(', ').map(z=>`<span>${z}</span>`).join('')}</div>`:''}${info(x)}<div class="row" style="margin-top:32px"><a class="btn pk" href="tel:+918000593616">Call now</a><a class="btn wa" href="${wa(`Hello *_SRI DURGA MEDISYS_* \n\nI came across your website and found *${w}* that I'm interested in. Could you please share some more details about the product, its price, and availability? \n\nWaiting for your response. Thank you!\n\nProduct: *_${w}_*`)}" target="_blank" rel="noopener">WhatsApp enquiry</a></div></div></div></div></section>`;
 const detail=(p,i)=>{const c=cn(p.c),b=[['Products',L.all],[c.n,L.cat(c.id)]];
 if(!p.k)return pdv(b.concat([[p.n]]),p.n,p.d,p.s,p,p.n);
 const it=items(p);
-if(i==null||!it[+i])return `<section style="padding-top:40px"><div class="w">${crumb(b.concat([[p.n]]))}<div class="sh"><h2>${p.n}</h2></div><div class="g">${it.map((x,j)=>tile(x.n,x.d,L.i(p.id,j))).join('')}</div></div></section>`;
+if(i==null||!it[+i])return `<section style="padding-top:40px"><div class="w">${crumb(b.concat([[p.n]]))}<div class="sh"><h2>${p.n}</h2></div><div class="g">${it.map((x,j)=>tile(x.n,x.d,L.i(p.id,j),'',x.key)).join('')}</div></div></section>`;
 const x=it[+i];return pdv(b.concat([[p.n,L.p(p.id)],[x.n]]),x.n,x.d,x.s,x,+i?x.n+' ('+p.n+')':x.n)};
 function grid(){const q=Q.toLowerCase(),l=P.filter(p=>(!F||p.c==F)&&(p.n+p.d).toLowerCase().includes(q));document.getElementById('grid').innerHTML=l.length?l.map(card).join(''):'<p style="color:var(--mut)">No products match. Try another word or call us.</p>';document.getElementById('chips').innerHTML=[['','All']].concat(C.map(c=>[c.id,c.n])).map(a=>`<button class="chip ${F==a[0]?'on':''}" onclick="go('${a[0]}');grid()">${a[1]}</button>`).join('')}
 const V={

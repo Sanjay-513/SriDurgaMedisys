@@ -33,10 +33,10 @@ const C=[
 ]},
 
 {id:'uro',n:'Uroflowmetry',d:'Auto-calibrated uroflowmetry system with printout and voiding chair.',i:[
-['Uroflowmetry System (DMS-UR-24)','Compact LCD uroflow module with sensor beaker and dot matrix printout.','',['32-bit microcontroller with SMD technology and 24-bit ADC measurement','Corrosion-free sensor; repeat tests without emptying the beaker','Printouts at 5 ml/div and 10 ml/div','Beaker full alert on LCD and LED','Last graph saved through power failure','Auto-calibrated; funnel and beaker are reusable and easy to clean'],[['Line voltage','85–265 VAC, 50–60 Hz, 50 mA'],['Power / temperature','Below 10 W, 0–55 °C'],['Micturition time','60 s normal, 300 s extended'],['Capacity','1000 ml / 2000 ml'],['Sensor','Strain gauge'],['Dimensions (w×h×d)','151 × 116 × 196 mm'],['Accuracy','±5% voided volume in reading, ±2% full range'],['Printer','Epson LX-310 dot matrix']]],
+['Uroflowmetry System (SDM-UR-24)','Compact LCD uroflow module with sensor beaker and dot matrix printout.','',['32-bit microcontroller with SMD technology and 24-bit ADC measurement','Corrosion-free sensor; repeat tests without emptying the beaker','Printouts at 5 ml/div and 10 ml/div','Beaker full alert on LCD and LED','Last graph saved through power failure','Auto-calibrated; funnel and beaker are reusable and easy to clean'],[['Line voltage','85–265 VAC, 50–60 Hz, 50 mA'],['Power / temperature','Below 10 W, 0–55 °C'],['Micturition time','60 s normal, 300 s extended'],['Capacity','1000 ml / 2000 ml'],['Sensor','Strain gauge'],['Dimensions (w×h×d)','151 × 116 × 196 mm'],['Accuracy','±5% voided volume in reading, ±2% full range'],['Printer','Epson LX-310 dot matrix']]],
 ['Uroflow module','Air compressor that supplies compressed dry air to the unit.',0,0],
 ['Sensor with beaker','Air compressor that supplies compressed dry air to the unit.',0,0],
-['Chain with funnel','Air compressor that supplies compressed dry air to the unit.',0,0],
+['Chair with funnel','Air compressor that supplies compressed dry air to the unit.',0,0],
 ['Printer','Air compressor that supplies compressed dry air to the unit.',0,0],
 ]},
 
@@ -274,5 +274,22 @@ const C=[
 
 
 ]}];
+const IMG={
+// product
+'Graspers':'images/products/laparoscopy/graspers.jpg',
+
+//Uroflowmetry
+'Printer':'images/products/uroflowmetry/Printer.jpeg',
+'Uroflow module':'images/products/uroflowmetry/Uroflow module.jpeg',
+'Uroflowmetry System (SDM-UR-24)':'images/products/uroflowmetry/Uroflowmetry System (SDM-UR-24).jpeg',
+'Chair with funnel':'images/products/uroflowmetry/Chair with funnel.jpeg',
+'Sensor with beaker':'images/products/uroflowmetry/Sensor with beaker.jpeg',
+
+// sub-products: 'Product > Sub-product'
+'Graspers > Maryland':'images/products/laparoscopy/maryland.jpg',
+'Graspers > Babcock':'images/products/laparoscopy/babcock.jpg',
+'Litho Digital > Handpiece':'images/products/lithotripsy/digital-handpiece.jpg',
+'Litho Digital Plus (DMS-LT-22) > Handpiece':'images/products/lithotripsy/plus-handpiece.jpg',
+};
 const P=[];C.forEach(c=>c.i.forEach(x=>P.push({id:P.length,c:c.id,cn:c.n,n:x[0],d:x[1],s:x[2],f:x[3],t:x[4],k:x[5]})));
 const cn=id=>C.find(c=>c.id==id);
