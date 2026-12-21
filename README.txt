@@ -5,7 +5,7 @@ This is my first project. hope it go well
 
 here I have keep the version control using
 
-version 1.0.1.03
+version 1.0.1.06
 1 - full product 
 0 - domain update,sever update
 0 - git deployment 

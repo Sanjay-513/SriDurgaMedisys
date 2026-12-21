@@ -76,3 +76,4 @@ footer h3{color:#fff;font-size:17px;margin-bottom:12px}footer a{display:block;pa
 @media(max-width:860px){.hg,.ab,.pd,.dk,.ct,.fg{grid-template-columns:1fr}.hero{padding:40px 0 56px}.tag{left:12px}.dk{padding:32px}.dk .row{justify-content:flex-start}.pd .ph{position:static}section{padding:60px 0}.hd{padding:10px 0;gap:6px 14px}nav{order:3;width:100%}.hd>.btn{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;border-radius:inherit}
+.lg{height:44px;width:auto;display:block}
