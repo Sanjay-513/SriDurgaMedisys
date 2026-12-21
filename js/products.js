@@ -1,7 +1,7 @@
 /* Product data. Edit here when the catalogue changes. */
 const C=[
 {id:'litho',n:'Lithotripsy Equipment',d:'Pneumatic intracorporeal lithotripters for kidney, ureter and bladder stones.',i:[
-['Litho Digital Plus (DMS-LT-22)','Direct-contact pneumatic lithotripsy under endoscopic vision, with digital pressure indication.','',0,0,
+['Litho Digital Plus (SDM-LT-22)','Direct-contact pneumatic lithotripsy under endoscopic vision, with digital pressure indication.','',0,0,
     
     [['Litho Module','Foot switch to control the unit hands-free during the procedure.'],
     ['Foot Switch','Foot switch to control the unit hands-free during the procedure'],
@@ -10,13 +10,13 @@ const C=[
     ['Probe','Litho probes for ureteroscopy (0.8, 1, 1.2, 1.5 mm / 610 mm), PCNL miniperc (0.8, 1, 1.2, 1.5 mm / 450 mm), PCNL (2, 2.5 mm / 450 mm) and Lithobridge (1, 1.2, 1.5 mm / 460 mm).'],
     ['Air Compressor','Air compressor that supplies compressed dry air to the unit.'],
     ['Suction Set','Suction set for the lithotripsy setup.'],
-    ['Complete Set ','Suction set for the lithotripsy setup.','',
+    ['Complete Set','Suction set for the lithotripsy setup.','',
         ['ABS plastic control unit, compact and light','Digitally controlled pulse mechanism for single and continuous modes','Continuous mode runs from 1 to 12 pulses per second','Control unit, handpiece and probe balanced for safety to the endoscope and against stone migration','Digital pressure display for finer measurement than the Litho Digital'],
     [['Line voltage','85–265 VAC, 50–60 Hz, 100 mA'],['Power / temperature','20 W, 0–60 °C'],['Input gas','Oxygen or compressed dry air'],['Inlet pressure','0.7 – 5.0 kg/cm²'],['Outlet pressure','0–5 kg/cm², digital display'],['Modes','Single pulse, continuous pulse'],['Dimensions (w×h×d)','220 × 126 × 196 mm'],['Weight','1120 g'],['Ureteroscopy probes','0.8, 1, 1.2, 1.5 mm / 610 mm'],['PCNL miniperc probes','0.8, 1, 1.2, 1.5 mm / 450 mm'],['PCNL probes','2, 2.5 mm / 450 mm'],['Lithobridge probes','1, 1.2, 1.5 mm / 460 mm']]
     ],
 ]],
 
-['Litho Digital ','Direct-contact pneumatic lithotripsy under endoscopic vision, with digital pressure indication.','',0,0,
+['Litho Digital (SDM-LT-21)','Direct-contact pneumatic lithotripsy under endoscopic vision, with digital pressure indication.','',0,0,
     
     [['Litho Module','Foot switch to control the unit hands-free during the procedure.'],
     ['Foot Switch','Foot switch to control the unit hands-free during the procedure'],
@@ -25,7 +25,7 @@ const C=[
     ['Probe','Litho probes for ureteroscopy (0.8, 1, 1.2, 1.5 mm / 610 mm), PCNL miniperc (0.8, 1, 1.2, 1.5 mm / 450 mm), PCNL (2, 2.5 mm / 450 mm) and Lithobridge (1, 1.2, 1.5 mm / 460 mm).'],
     ['Air Compressor','Air compressor that supplies compressed dry air to the unit.'],
     ['Suction Set','Suction set for the lithotripsy setup.'],
-    ['Complete Set ','Suction set for the lithotripsy setup.','',
+    ['Complete Set','Suction set for the lithotripsy setup.','',
         ['ABS plastic control unit, compact and light','Digitally controlled pulse mechanism for single and continuous modes','Continuous mode runs from 1 to 12 pulses per second','Control unit, handpiece and probe balanced for safety to the endoscope and against stone migration','Digital pressure display for finer measurement than the Litho Digital'],
     [['Line voltage','85–265 VAC, 50–60 Hz, 100 mA'],['Power / temperature','20 W, 0–60 °C'],['Input gas','Oxygen or compressed dry air'],['Inlet pressure','0.7 – 5.0 kg/cm²'],['Outlet pressure','0–5 kg/cm², digital display'],['Modes','Single pulse, continuous pulse'],['Dimensions (w×h×d)','220 × 126 × 196 mm'],['Weight','1120 g'],['Ureteroscopy probes','0.8, 1, 1.2, 1.5 mm / 610 mm'],['PCNL miniperc probes','0.8, 1, 1.2, 1.5 mm / 450 mm'],['PCNL probes','2, 2.5 mm / 450 mm'],['Lithobridge probes','1, 1.2, 1.5 mm / 460 mm']]
     ],
@@ -74,10 +74,10 @@ const C=[
 ['Mauermayer Stone Punch','With handle and obturator, 23 Fr punch sheath.','23 Fr',0,0],
 ['Optical Biopsy Forceps','For endoscopic biopsy.','',0,0],
 
-['Male Urethral Dilator Set ','content Venum da namba','',0,0],
-['Female Urthral Dilator Set ','content Venum da namba','',0,0],
+['Male Urethral Dilator Set','content Venum da namba','',0,0],
+['Female Urthral Dilator Set','content Venum da namba','',0,0],
 ['Heygroove Dilator Set','content Venum da namba','',0,0],
-['Alkyne Metal Dilator Set ','content Venum da namba','',0,0],
+['Alkyne Metal Dilator Set','content Venum da namba','',0,0],
 ['Alkyne Needle','content Venum da namba','',0,0],
 ['Suprapubic Trocar','content Venum da namba','',0,0],
 
@@ -86,7 +86,7 @@ const C=[
 ['Bug Bee Hook Electrode','content Venum da namba','',0,0],
 ['Ring Retractor','content Venum da namba','',0,0],
 ['Male Meatal Dilator Metal','content Venum da namba','',0,0],
-['Male Meatal Dilator With Hole ','content Venum da namba','',0,0],
+['Male Meatal Dilator With Hole','content Venum da namba','',0,0],
 ['Single Stem Monopolar Cable','content Venum da namba','',0,0],
 ['Single Stem Bipolar Cable','content Venum da namba','',0,0],
 ['Double Stem Monopolar Cable','content Venum da namba','',0,0],
@@ -95,6 +95,7 @@ const C=[
 ['URS Alligator Forceps','Ureteroscopy forceps, 360 mm.','3, 4, 5 Fr',0,0],
 ['URS Bipronge Forceps','Ureteroscopy forceps, 610 mm.','2.5 , 3 , 4 , 5 Fr',0,0],
 ['URS Tripronge Forceps','Ureteroscopy forceps, 610 mm.','2.5 , 3 , 4 , 5 Fr',0,0],
+['URS Tripronge Forceps (U handle)','Ureteroscopy forceps, 610 mm.','2.5 , 3 , 4 , 5 Fr',0,0],
 
 ['PCNL Alligator Forceps','PCNL Forceps 360 mm.','6, 7, 8, 9, 12 Fr',0,0],
 ['PCNL Peanut Forceps','PCNL Forceps 360 mm.','6, 7, 8, 9, 12 Fr',0,0],
@@ -275,8 +276,26 @@ const C=[
 
 ]}];
 const IMG={
-// product
-'Graspers':'images/products/laparoscopy/graspers.jpg',
+//lithotripsy
+'Litho Digital Plus (SDM-LT-22)':'images/products/lithotripsy/Litho Digital Plus (SDM-LT-22).jpeg',
+'Litho Digital Plus (SDM-LT-22) > Probe':'images/products/lithotripsy/Probe.jpeg',
+'Litho Digital Plus (SDM-LT-22) > Suction Set':'images/products/lithotripsy/Suction Set.jpeg',
+'Litho Digital Plus (SDM-LT-22) > Handpiece':'images/products/lithotripsy/Handpiece.jpeg',
+'Litho Digital Plus (SDM-LT-22) > Air Compressor':'images/products/lithotripsy/Air Compressor.jpeg',
+'Litho Digital Plus (SDM-LT-22) > Oxygen Regulator':'images/products/lithotripsy/Oxygen Regulator.jpeg',
+'Litho Digital Plus (SDM-LT-22) > Complete Set':'images/products/lithotripsy/Litho Digital Plus (SDM-LT-22).jpeg',
+'Litho Digital Plus (SDM-LT-22) > Litho Module':'images/products/lithotripsy/Litho Module.jpeg',
+'Litho Digital Plus (SDM-LT-22) > Foot Switch':'images/products/lithotripsy/Foot Switch.jpeg',
+
+'Litho Digital (SDM-LT-21)':'images/products/lithotripsy/Litho Digital (SDM-LT-21).jpeg',
+'Litho Digital (SDM-LT-21) > Probe':'images/products/lithotripsy/Probe.jpeg',
+'Litho Digital (SDM-LT-21) > Suction Set':'images/products/lithotripsy/Suction Set.jpeg',
+'Litho Digital (SDM-LT-21) > Handpiece':'images/products/lithotripsy/Handpiece.jpeg',
+'Litho Digital (SDM-LT-21) > Air Compressor':'images/products/lithotripsy/Air Compressor.jpeg',
+'Litho Digital (SDM-LT-21) > Oxygen Regulator':'images/products/lithotripsy/Oxygen Regulator.jpeg',
+'Litho Digital (SDM-LT-21) > Complete Set':'images/products/lithotripsy/Litho Digital (SDM-LT-21).jpeg',
+'Litho Digital (SDM-LT-21) > Litho Module':'images/products/lithotripsy/Litho Module Single.jpeg',
+'Litho Digital (SDM-LT-21) > Foot Switch':'images/products/lithotripsy/Foot Switch.jpeg',
 
 //Uroflowmetry
 'Printer':'images/products/uroflowmetry/Printer.jpeg',
@@ -285,6 +304,77 @@ const IMG={
 'Chair with funnel':'images/products/uroflowmetry/Chair with funnel.jpeg',
 'Sensor with beaker':'images/products/uroflowmetry/Sensor with beaker.jpeg',
 
+//Led Ligth Source
+'Fibre Optic Cable':'images/products/led-light-source/Fibre Optic Cable.jpeg',
+'LED Light Source':'images/products/led-light-source/LED Light Source.jpeg',
+
+//Urology Instrument 
+// Urology Instruments & Accessories
+'Cystoscope Sheath':'images/products/urology/Cystoscope Sheath.jpeg',
+'Double Channel Cystoscope Bridge':'images/products/urology/Double Channel Cystoscope Bridge.jpeg',
+'Single Channel Cystoscope Bridge':'images/products/urology/Single Channel Cystoscope Bridge.jpeg',
+'Litho Bridge For Fragmentation':'images/products/urology/Litho Bridge For Fragmentation.jpeg',
+'R Wolf Type Cystoscope Sheath':'images/products/urology/R Wolf Type Cystoscope Sheath.jpeg',
+'R Wolf Type Double Channel Cystoscope Bridge':'images/products/urology/R Wolf Type Double Channel Cystoscope Bridge.jpeg',
+'R Wolf Type Single Channel Cystoscope Bridge':'images/products/urology/R Wolf Type Single Channel Cystoscope Bridge.jpeg',
+'R Wolf Type Litho Bridge For Fragmentation':'images/products/urology/R Wolf Type Litho Bridge For Fragmentation.jpeg',
+'Optical Urethrotome Sheath (Storz Type), Half Moon':'images/products/urology/Optical Urethrotome Sheath (Storz Type), Half Moon.jpeg',
+'Optical Urethrotome Sheath (R Wolf Type), Half Moon':'images/products/urology/Optical Urethrotome Sheath (R Wolf Type), Half Moon.jpeg',
+'Urethrotome Bridge':'images/products/urology/Urethrotome Bridge.jpeg',
+'Otis Urethrotomy':'images/products/urology/Otis Urethrotomy.jpeg',
+'TURP Visual Obturator':'images/products/urology/TURP Visual Obturator.jpeg',
+'TURP Loops and Electrodes':'images/products/urology/TURP Loops and Electrodes.jpeg',
+'TURP Irrigation Tubing Set':'images/products/urology/TURP Irrigation Tubing Set.jpeg',
+'Tommy Syringe':'images/products/urology/Tommy Syringe.jpeg',
+'Ellik Evacuator':'images/products/urology/Ellik Evacuator.jpeg',
+
+'Resectoscope Working Element':'images/products/urology/Resectoscope Working Element.jpeg',
+'Resectoscope Sheath, Continuous Irrigation':'images/products/urology/Resectoscope Sheath, Continuous Irrigation.jpeg',
+
+'Nephroscope Rotative Sheath, R Wolf Type':'images/products/urology/Nephroscope Rotative Sheath, R Wolf Type.jpeg',
+'Stone Crushing Forceps':'images/products/urology/Stone Crushing Forceps.jpeg',
+'Mauermayer Stone Punch':'images/products/urology/Mauermayer Stone Punch.jpeg',
+'Optical Biopsy Forceps':'images/products/urology/Optical Biopsy Forceps.jpeg',
+
+'Male Urethral Dilator Set':'images/products/urology/Male Urethral Dilator Set.jpeg',
+'Female Urthral Dilator Set':'images/products/urology/Female Urthral Dilator Set.jpeg',
+'Heygroove Dilator Set':'images/products/urology/Heygroove Dilator Set.jpeg',
+'Alkyne Metal Dilator Set':'images/products/urology/Alkyne Metal Dilator Set.jpeg',
+'Alkyne Needle':'images/products/urology/Alkyne Needle.jpeg',
+'Suprapubic Trocar':'images/products/urology/Suprapubic Trocar.jpeg',
+
+'Bug Bee Electrode Cystoscope':'images/products/urology/Bug Bee Electrode Cystoscope.jpeg',
+'Bug Bee Electrode':'images/products/urology/Bug Bee Electrode.jpeg',
+'Bug Bee Hook Electrode':'images/products/urology/Bug Bee Hook Electrode.jpeg',
+'Ring Retractor':'images/products/urology/Ring Retractor.jpeg',
+'Male Meatal Dilator Metal':'images/products/urology/Male Meatal Dilator Metal.jpeg',
+'Male Meatal Dilator With Hole':'images/products/urology/Male Meatal Dilator With Hole.jpeg',
+
+'Single Stem Monopolar Cable':'images/products/urology/Single Stem Monopolar Cable.jpeg',
+'Single Stem Bipolar Cable':'images/products/urology/Single Stem Bipolar Cable.jpeg',
+'Double Stem Monopolar Cable':'images/products/urology/Double Stem Monopolar Cable.jpeg',
+'Double Stem Bipolar Cable':'images/products/urology/Double Stem Bipolar Cable.jpeg',
+
+'URS Alligator Forceps':'images/products/urology/URS Alligator Forceps.jpeg',
+'URS Bipronge Forceps':'images/products/urology/URS Bipronge Forceps.jpeg',
+'URS Tripronge Forceps':'images/products/urology/URS Tripronge Forceps.jpeg',
+'URS Tripronge Forceps (U handle)':'images/products/urology/URS Tripronge Forcep.jpeg',
+
+'PCNL Alligator Forceps':'images/products/urology/PCNL Alligator Forceps.jpeg',
+'PCNL Peanut Forceps':'images/products/urology/PCNL Peanut Forceps.jpeg',
+'PCNL Biprong Forceps':'images/products/urology/PCNL Biprong Forceps.jpeg',
+'PCNL Triprong Forceps':'images/products/urology/PCNL Triprong Forceps.jpeg',
+
+'PCNL Miniperc Alligator Forceps':'images/products/urology/PCNL Miniperc Alligator Forceps.jpeg',
+'PCNL Miniperc Biprong Forceps':'images/products/urology/PCNL Miniperc Biprong Forceps.jpeg',
+'PCNL Miniperc Triprong Forceps':'images/products/urology/PCNL Miniperc Triprong Forceps.jpeg',
+
+'Stent Removing':'images/products/urology/Stent Removing.jpeg',
+'Cup Biopsy Forceps':'images/products/urology/Cup Biopsy Forceps.jpeg',
+'Hysteroscopy Grasper':'images/products/urology/Hysteroscopy Grasper.jpeg',
+'Hysteroscopy Scissor':'images/products/urology/Hysteroscopy Scissor.jpeg',
+// product
+'Graspers':'images/products/laparoscopy/graspers.jpg',
 // sub-products: 'Product > Sub-product'
 'Graspers > Maryland':'images/products/laparoscopy/maryland.jpg',
 'Graspers > Babcock':'images/products/laparoscopy/babcock.jpg',
