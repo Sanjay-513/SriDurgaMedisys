@@ -199,10 +199,10 @@ const C=[
 ['Bi - Clamp & Sealers', 'Content Venum Namba','',0,0,
     [
         ['Bi - Clamp Metal New ','Content Venum Namba'],
-        ['Bi - Clamp Metal ','Content Venum Namba'],
-        ['Bi - Clamp Coated ','Content Venum Namba'],
-        ['Vessel Sealer 5 mm ','Content Venum Namba',' 5mm '],
-        ['Vessel Sealer with Cutter 10 mm ','Content Venum Namba',' 10 mm '],
+        ['Bi - Clamp Metal','Content Venum Namba'],
+        ['Bi - Clamp Coated','Content Venum Namba'],
+        ['Vessel Sealer 5 mm','Content Venum Namba',' 5mm '],
+        ['Vessel Sealer with Cutter 10 mm','Content Venum Namba',' 10 mm '],
     ]
 ],
 ['Uterine Manipulator & Vaginal Tube', 'Content Venum Namba','',0,0,
@@ -235,7 +235,7 @@ const C=[
         ['Turp Inner & Outer Sheath', 'Content Venum Namba'],
         ['Operative Sheath', 'Content Venum Namba'],
         ['Diagonistic Sheath Double Channel','Content Venum Namba'],
-        ['Diagonistic Sheath Double Channel','Content Venum Namba']
+        ['Diagonistic Sheath Single Channel','Content Venum Namba']
     ]
 ],
 ['Claw Forceps','Content Venum Namba','',0,0,
@@ -373,6 +373,159 @@ const IMG={
 'Cup Biopsy Forceps':'images/products/urology/Cup Biopsy Forceps.jpeg',
 'Hysteroscopy Grasper':'images/products/urology/Hysteroscopy Grasper.jpeg',
 'Hysteroscopy Scissor':'images/products/urology/Hysteroscopy Scissor.jpeg',
+
+// Laparoscopy Instruments & Accessories
+
+// Main products
+
+  'Reducers': 'images/products/laparoscopy/Reducers.jpg',
+  'Multi Function Trocars': 'images/products/laparoscopy/Multi Function Trocars.jpg',
+  'Flap Trocars': 'images/products/laparoscopy/Flap Trocars.jpg',
+  'Safety Trocars': 'images/products/laparoscopy/Safety Trocars.jpg',
+  'Hasson Trocars': 'images/products/laparoscopy/Hasson Trocars.jpg',
+  'Disposable Trocars': 'images/products/laparoscopy/Disposable Trocars.jpg',
+  'Veress Needle': 'images/products/laparoscopy/Veress Needle.jpg',
+
+  // Clip Applicator
+  'Clip Applicator': 'images/products/laparoscopy/Clip Applicator.jpg',
+  'Clip Applicator > Clip Applicator 3 in 1': 'images/products/laparoscopy/Clip Applicator 3 in 1.jpg',
+  'Clip Applicator > Hemo Lock Clip Applicator': 'images/products/laparoscopy/Hemo Lock Clip Applicator.jpg',
+  'Clip Applicator > Clip Applicator 90 deg': 'images/products/laparoscopy/Clip Applicator 90 deg.jpg',
+  'Clip Applicator > Clip Applicator S/A - Adjustable Jaws': 'images/products/laparoscopy/Clip Applicator S_A - Adjustable Jaws.jpg',
+  'Clip Applicator > Hemo Lock Clip Applicaator 5 mm': 'images/products/laparoscopy/Hemo Lock Clip Applicaator 5 mm.jpg',
+  'Clip Applicator > Clip Applicator 5 mm': 'images/products/laparoscopy/Clip Applicator 5 mm.jpg',
+
+  // Needle Holders
+  'Needle Holders': 'images/products/laparoscopy/Needle Holders.jpg',
+  'Needle Holders > Ethicon Needle Holder': 'images/products/laparoscopy/Ethicon Needle Holder.jpg',
+  'Needle Holders > Storz Needle Holder': 'images/products/laparoscopy/Storz Needle Holder.jpg',
+  'Needle Holders > Self Riding Jaw': 'images/products/laparoscopy/Self Riding Jaw.jpg',
+  'Needle Holders > Curved Jaw': 'images/products/laparoscopy/Curved Jaw.jpg',
+  'Needle Holders > Stright Jaw': 'images/products/laparoscopy/Stright Jaw.jpg',
+  'Needle Holders > Parrot Jaw': 'images/products/laparoscopy/Parrot Jaw.jpg',
+  'Needle Holders > 1/2 Tooth Jaw': 'images/products/laparoscopy/1_2 Tooth Jaw.jpg',
+
+  // Nande Needle
+  'Nande Needle': 'images/products/laparoscopy/Nande Needle.jpg',
+  'Nande Needle > Nande Needle Right': 'images/products/laparoscopy/Nande Needle Right.jpg',
+  'Nande Needle > Nande Needle Left': 'images/products/laparoscopy/Nande Needle Left.jpg',
+  'Nande Needle > Nande Needle Curved': 'images/products/laparoscopy/Nande Needle Curved.jpg',
+
+  // Other Needles and Handles
+  'TOT Needle R & L': 'images/products/laparoscopy/TOT Needle R & L.jpg',
+  'Port Closure Needle': 'images/products/laparoscopy/Port Closure Needle.jpg',
+  'Handle Plain': 'images/products/laparoscopy/Handle Plain.jpg',
+  'Handle with Rachet': 'images/products/laparoscopy/Handle with Rachet.jpg',
+
+  // Scissor
+  'Scissor': 'images/products/laparoscopy/Scissor.jpg',
+  'Scissor > D/A Curved Scissor': 'images/products/laparoscopy/D_A Curved Scissor.jpg',
+  'Scissor > D/A Stright Scissor': 'images/products/laparoscopy/D_A Stright Scissor.jpg',
+  'Scissor > D/A Short Scissor': 'images/products/laparoscopy/D_A Short Scissor.jpg',
+  'Scissor > Micro Scissor': 'images/products/laparoscopy/Micro Scissor.jpg',
+  'Scissor > S/A Scissor': 'images/products/laparoscopy/S_A Scissor.jpg',
+  'Scissor > Hook Scissor': 'images/products/laparoscopy/Hook Scissor.jpg',
+
+  // Graspers
+  'Graspers': 'images/products/laparoscopy/Graspers.jpg',
+  'Graspers > Maryland Flat': 'images/products/laparoscopy/Maryland Flat.jpg',
+  'Graspers > Maryland': 'images/products/laparoscopy/Maryland.jpg',
+  'Graspers > Babcock': 'images/products/laparoscopy/Babcock.jpg',
+  'Graspers > Bowl': 'images/products/laparoscopy/Bowl.jpg',
+  'Graspers > Serrated': 'images/products/laparoscopy/Serrated.jpg',
+  'Graspers > Universal': 'images/products/laparoscopy/Universal.jpg',
+  'Graspers > Serrated Short': 'images/products/laparoscopy/Serrated Short.jpg',
+  'Graspers > Claw': 'images/products/laparoscopy/Claw.jpg',
+  'Graspers > Allis & Allis Toothed': 'images/products/laparoscopy/Allis & Allis Toothed.jpg',
+  'Graspers > Mixer': 'images/products/laparoscopy/Mixer.jpg',
+  'Graspers > Biopsy': 'images/products/laparoscopy/Biopsy.jpg',
+  'Graspers > Tinaculum': 'images/products/laparoscopy/Tinaculum.jpg',
+  'Graspers > Debeky': 'images/products/laparoscopy/Debeky.jpg',
+  'Graspers > Endo Clinch': 'images/products/laparoscopy/Endo Clinch.jpg',
+  'Graspers > Rat Tooth': 'images/products/laparoscopy/Rat Tooth.jpg',
+
+  // Graspers - 3 mm Inserts
+  'Graspers > 3 mm Inserts': 'images/products/laparoscopy/3 mm Inserts.jpg',
+  'Graspers > 3 mm Inserts > Mixer 90 deg': 'images/products/laparoscopy/Mixer 90 deg.jpg',
+  'Graspers > 3 mm Inserts > Oval Bowl': 'images/products/laparoscopy/Oval Bowl.jpg',
+  'Graspers > 3 mm Inserts > Curved Scissor , Bowl , Alligator': 'images/products/laparoscopy/Curved Scissor , Bowl , Alligator.jpg',
+  'Graspers > 3 mm Inserts > 1 x 2 Tooth': 'images/products/laparoscopy/1 x 2 Tooth.jpg',
+
+  // Bi - Polars
+  'Bi - Polars': 'images/products/laparoscopy/Bi - Polars.jpg',
+  'Bi - Polars > Bi - Polar Double Action': 'images/products/laparoscopy/Bi - Polar Double Action.jpeg',
+  'Bi - Polars > Bi - Polar Single Action Detachable': 'images/products/laparoscopy/Bi - Polar Single Action Detachable.jpeg',
+  'Bi - Polars > Bi - Polar X - Handle': 'images/products/laparoscopy/Bi - Polar X - Handle.jpeg',
+  'Bi - Polars > Bi - Polar U - Handle': 'images/products/laparoscopy/Bi - Polar U - Handle.jpeg',
+
+  // Bi - Clamp & Sealers
+  'Bi - Clamp & Sealers': 'images/products/laparoscopy/Bi - Clamp & Sealers.jpg',
+  'Bi - Clamp & Sealers > Bi - Clamp Metal New': 'images/products/laparoscopy/Bi - Clamp Metal New.jpeg',
+  'Bi - Clamp & Sealers > Bi - Clamp Metal': 'images/products/laparoscopy/Bi - Clamp Metal.jpeg',
+  'Bi - Clamp & Sealers > Bi - Clamp Coated': 'images/products/laparoscopy/Bi - Clamp Coated.jpeg',
+  'Bi - Clamp & Sealers > Vessel Sealer 5 mm': 'images/products/laparoscopy/Vessel Sealer 5 mm.jpeg',
+  'Bi - Clamp & Sealers > Vessel Sealer with Cutter 10 mm': 'images/products/laparoscopy/Vessel Sealer with Cutter 10 mm.jpeg',
+
+  // Uterine Manipulator & Vaginal Tube
+  'Uterine Manipulator & Vaginal Tube': 'images/products/laparoscopy/Uterine Manipulator & Vaginal Tube.jpeg',
+  'Uterine Manipulator & Vaginal Tube > Uterine Manipulator Mangeshikar': 'images/products/laparoscopy/Uterine Manipulator Mangeshikar.jpeg',
+  'Uterine Manipulator & Vaginal Tube > Uterine Manipulator Storz': 'images/products/laparoscopy/Uterine Manipulator Storz.jpeg',
+  'Uterine Manipulator & Vaginal Tube > Uterine Manipulator with Die Injector': 'images/products/laparoscopy/Uterine Manipulator with Die Injector.jpeg',
+  'Uterine Manipulator & Vaginal Tube > Sukadhya Mangeshikar': 'images/products/laparoscopy/Sukadhya Mangeshikar.jpeg',
+  'Uterine Manipulator & Vaginal Tube > Uterine Manipulator Cup Set of 3': 'images/products/laparoscopy/Uterine Manipulator Cup Set of 3.jpeg',
+  'Uterine Manipulator & Vaginal Tube > Marwa Manipulator': 'images/products/laparoscopy/Marwa Manipulator.jpeg',
+  'Uterine Manipulator & Vaginal Tube > Uterine Manipulator V Type': 'images/products/laparoscopy/Uterine Manipulator V Type.jpeg',
+  'Uterine Manipulator & Vaginal Tube > Vaginal Tube': 'images/products/laparoscopy/Vaginal Tube.jpeg',
+
+  // Suction & Reducers
+  'Suction & Reducers': 'images/products/laparoscopy/Suction & Reducers.jpeg',
+  'Suction & Reducers > Suction Trumpet 10 / 5': 'images/products/laparoscopy/Suction Trumpet 10 - 5.jpeg',
+  'Suction & Reducers > Suction Thumb Control 10 / 5': 'images/products/laparoscopy/Suction Thumb Control 10 - 5.jpeg',
+  'Suction & Reducers > Suction Trumpet 5 mm': 'images/products/laparoscopy/Suction Trumpet 5 mm.jpeg',
+  'Suction & Reducers > Suction Thumb Control 5mm': 'images/products/laparoscopy/Suction Thumb Control 5mm.jpeg',
+  'Suction & Reducers > Scope Protection Tube': 'images/products/laparoscopy/Scope Protection Tube.jpeg',
+  'Suction & Reducers > Reducers': 'images/products/laparoscopy/Reducers.jpeg',
+
+  // Working Element & Sheath
+  'Working Element & Sheath': 'images/products/laparoscopy/Working Element & Sheath.jpg',
+  'Working Element & Sheath > Working Element Active': 'images/products/laparoscopy/Working Element Active.jpeg',
+  'Working Element & Sheath > Working Element Passive': 'images/products/laparoscopy/Working Element Passive.jpeg',
+  'Working Element & Sheath > Working Element Double Stem': 'images/products/laparoscopy/Working Element Double Stem.jpeg',
+  'Working Element & Sheath > Turp Inner & Outer Sheath': 'images/products/laparoscopy/Turp Inner & Outer Sheath.jpeg',
+  'Working Element & Sheath > Operative Sheath': 'images/products/laparoscopy/Operative Sheath.jpeg',
+  'Working Element & Sheath > Diagonistic Sheath Double Channel': 'images/products/laparoscopy/Diagonistic Sheath Double Channel.jpeg',
+  'Working Element & Sheath > Diagonistic Sheath Single Channel': 'images/products/laparoscopy/Diagonistic Sheath Single Channel.jpeg',
+
+  // Claw Forceps
+  'Claw Forceps': 'images/products/laparoscopy/Claw Forceps.jpeg',
+  'Claw Forceps > Claw Forcep 10 mm': 'images/products/laparoscopy/Claw Forcep 10 mm.jpeg',
+  'Claw Forceps > Spoon 10 mm': 'images/products/laparoscopy/Spoon 10 mm.jpeg',
+
+  // Mini Lap & Die Injector
+  'Mini Lap & Die Injector': 'images/products/laparoscopy/Mini Lap & Die Injector.jpeg',
+  'Mini Lap & Die Injector > Mini Lap': 'images/products/laparoscopy/Mini Lap.jpeg',
+  'Mini Lap & Die Injector > Die Injector 1': 'images/products/laparoscopy/Die Injector 1.jpeg',
+  'Mini Lap & Die Injector > Die Injector 2': 'images/products/laparoscopy/Die Injector 2.jpeg',
+
+  // Fan Retractors & Gold Finger
+  'Fan Retractors & Gold Finger': 'images/products/laparoscopy/Fan Retractors & Gold Finger.jpeg',
+  'Fan Retractors & Gold Finger > Liver Retractor 5 mm': 'images/products/laparoscopy/Liver Retractor 5 mm.jpeg',
+  'Fan Retractors & Gold Finger > Liver Retractor 10 mm': 'images/products/laparoscopy/Liver Retractor 10 mm.jpeg',
+  'Fan Retractors & Gold Finger > Fan Retractor Elevated': 'images/products/laparoscopy/Fan Retractor Elevated.jpeg',
+
+  // Electrodes, Knives, Myoma Screw & Ring Band Applicator
+  'Electrodes, Knives, Myoma Screw & Ring Band Applicator': 'images/products/laparoscopy/Electrodes, Knives, Myoma Screw & Ring Band Applicator.jpg',
+  'Electrodes, Knives, Myoma Screw & Ring Band Applicator > Bi - Polar Hook': 'images/products/laparoscopy/Bi - Polar Hook.jpeg',
+  'Electrodes, Knives, Myoma Screw & Ring Band Applicator > Hook': 'images/products/laparoscopy/Hook.jpeg',
+  'Electrodes, Knives, Myoma Screw & Ring Band Applicator > Spatula': 'images/products/laparoscopy/Spatula.jpeg',
+  'Electrodes, Knives, Myoma Screw & Ring Band Applicator > Aspiration Needle': 'images/products/laparoscopy/Aspiration Needle.jpeg',
+  'Electrodes, Knives, Myoma Screw & Ring Band Applicator > Knot Pusher 5mm': 'images/products/laparoscopy/Knot Pusher 5mm.jpeg',
+  'Electrodes, Knives, Myoma Screw & Ring Band Applicator > Knot Pusher with Reducer 3 mm': 'images/products/laparoscopy/Knot Pusher with Reducer 3 mm.jpeg',
+  'Electrodes, Knives, Myoma Screw & Ring Band Applicator > Endo Knife': 'images/products/laparoscopy/Endo Knife.jpeg',
+  'Electrodes, Knives, Myoma Screw & Ring Band Applicator > Myoma Screw': 'images/products/laparoscopy/Myoma Screw.jpeg',
+  'Electrodes, Knives, Myoma Screw & Ring Band Applicator > PCOD Needle': 'images/products/laparoscopy/PCOD Needle.jpeg',
+  'Electrodes, Knives, Myoma Screw & Ring Band Applicator > Ring Band Applicator': 'images/products/laparoscopy/Ring Band Applicator.jpeg',
+
 // product
 'Graspers':'images/products/laparoscopy/graspers.jpg',
 // sub-products: 'Product > Sub-product'
